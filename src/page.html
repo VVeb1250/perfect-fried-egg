@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ไข่ดาวนัดชิง</title>
+<meta name="claude:search" content="เกม 3D ทอดไข่ดาว 60 วินาที เอียงและหมุนกระทะให้ไข่เป๊ะที่สุด กรรมการวัดแบบงานวิศวกรรมแล้วออกใบรับรอง จากนั้นลูกค้าก็กินโดยไม่สนใจ ยิ่งแก้มือยิ่งเกร็ง กรรมการสามคนนั่งจ้องจากหลังเตา ครัวญี่ปุ่นแบบหน้าตาย เล่นด้วยคีย์บอร์ด เอียงมือถือ หรือลากนิ้ว A deadpan 3D three.js fried egg balance game.">
+<style>
+/*FONTS*/
+/*STYLE*/
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="c" aria-label="กระทะไข่ดาวบนเตา"></canvas>
+<div id="info" class="hud"><div id="clock" aria-label="เวลาที่เหลือ">60</div><div id="day">วันที่ 1</div><div id="grip" role="meter" aria-label="มือเกร็ง" aria-valuemin="0" aria-valuemax="100"><span>มือเกร็ง</span><i><b></b></i></div></div>
+<div id="side" class="hud"><button id="gyro" aria-pressed="false" hidden>Gyro: ปิด</button><button id="mute" aria-pressed="false">เสียง: เปิด</button><button id="again">เริ่มใหม่</button></div>
+<div id="hint" class="off" aria-live="polite"></div>
+<div id="pad" hidden>
+ <div id="spin"><button id="ccw" aria-label="หมุนทวนเข็ม">↺<br>หมุน</button><button id="cw" aria-label="หมุนตามเข็ม">↻<br>หมุน</button></div>
+ <button id="level" aria-label="ตั้งท่าถือตอนนี้เป็นศูนย์"><i><b></b></i>ตั้งศูนย์</button>
+ <button id="serve">เสิร์ฟ</button>
+</div>
+<section id="start" class="sheet">
+ <h1>ไข่ดาวนัดชิง</h1>
+ <p>ไข่ดาวต้องเป๊ะ ไม่มีใครถามว่าทำไม</p>
+ <button class="go" id="begin">ตอกไข่</button>
+ <p id="ctl"></p>
+ <button id="lesson" class="plain" hidden>อ่านคู่มืออีกครั้ง</button>
+</section>
+<section id="book" hidden>
+ <header>คู่มือปฏิบัติงานทอดไข่ดาว <small>ฉบับแก้ไขครั้งที่ 47</small></header>
+ <h2>ตัวอย่างไข่ที่เป๊ะ <span>อย่างละหนึ่งเรื่อง</span></h2>
+ <div id="pages"></div>
+ <div class="two"><button id="bskip">ข้าม</button><button class="go" id="practice">เข้าฝึก</button></div>
+</section>
+<section id="manual" hidden>
+ <header>คู่มือปฏิบัติงานทอดไข่ดาว <small>ฉบับแก้ไขครั้งที่ 47</small></header>
+ <div id="demo"></div>
+ <div id="mtext" aria-live="polite"><b id="mstep"></b><strong id="mdo"></strong><span id="mnote"></span></div>
+ <button id="skip">ข้าม</button>
+</section>
+<div id="quote" aria-live="polite" hidden></div>
+<section id="result" class="sheet" hidden aria-live="polite">
+ <div id="resHead"><div id="rank"></div><div id="total"></div></div>
+ <ul id="rows"></ul><p id="advice"></p>
+ <div class="two"><button id="proof">ใบรับรอง</button><button class="go" id="retry">พรุ่งนี้</button></div>
+</section>
+<section id="cert" hidden><img id="shot" alt="ใบรับรองความเป๊ะของไข่ฟองนี้"><div><button id="save">บันทึกรูป</button><button id="cclose">ปิด</button></div><p id="certmsg" aria-live="polite"></p></section>
+<section id="nogl" class="sheet" hidden><h1>เปิดเกมไม่ได้</h1><p>เบราว์เซอร์นี้ปิดหรือไม่รองรับ WebGL ลองเปิด hardware acceleration หรือใช้เบราว์เซอร์อื่น</p></section>
+<script>/*THREE*/</script>
+<script id="core">
+/*CORE*/
+</script>
+<script>
+/*VIEW*/
+</script>
+<script>
+/*GAME*/
+</script>
+</body>
+</html>
